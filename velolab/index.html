@@ -23,8 +23,9 @@
     </a>
     <nav class="site-nav" aria-label="Navigazione">
       <a href="#funzioni">Funzioni</a>
-      <a href="#installazione">Installazione</a>
-      <a href="https://github.com/Whiteware-Lab/VeloLab-releases/releases">Versioni</a>
+      <a href="#schermate">Schermate</a>
+      <a href="#marker">Marker</a>
+      <a href="#installazione">Installa</a>
     </nav>
   </header>
   <main>
@@ -49,6 +50,45 @@
         </div>
       </div>
     </section>
+    <section class="section screenshot-section" id="schermate" aria-labelledby="screenshots-title">
+      <div class="section-heading">
+        <p class="eyebrow">L’app, passo dopo passo</p>
+        <h2 id="screenshots-title">Dentro VeloLab</h2>
+        <p>Dalle misure alla preparazione della ripresa. Apri una schermata per vederla più grande in una nuova scheda.</p>
+      </div>
+      <div class="screenshot-grid">
+        <figure class="app-screenshot">
+          <a class="screenshot-image" href="../assets/velolab/screenshots/home.png" target="_blank" rel="noopener" aria-label="Apri la schermata: La panoramica">
+            <img src="../assets/velolab/screenshots/home.png" alt="VeloLab: la panoramica" width="600" height="1350" loading="lazy" decoding="async">
+          </a>
+          <figcaption><h3>La panoramica</h3><p>Scegli l’atleta e prepara la sessione dalla schermata principale.</p></figcaption>
+        </figure>
+        <figure class="app-screenshot">
+          <a class="screenshot-image" href="../assets/velolab/screenshots/bike-configuration.png" target="_blank" rel="noopener" aria-label="Apri la schermata: Le quote della bici">
+            <img src="../assets/velolab/screenshots/bike-configuration.png" alt="VeloLab: le quote della bici" width="600" height="1350" loading="lazy" decoding="async">
+          </a>
+          <figcaption><h3>Le quote della bici</h3><p>Consulta la geometria del telaio e le misure usate per l’allineamento.</p></figcaption>
+        </figure>
+        <figure class="app-screenshot">
+          <a class="screenshot-image" href="../assets/velolab/screenshots/position-profiles.png" target="_blank" rel="noopener" aria-label="Apri la schermata: Gli assetti">
+            <img src="../assets/velolab/screenshots/position-profiles.png" alt="VeloLab: gli assetti" width="600" height="1350" loading="lazy" decoding="async">
+          </a>
+          <figcaption><h3>Gli assetti</h3><p>Scegli la bici e conserva posizioni diverse, come Endurance e Race.</p></figcaption>
+        </figure>
+        <figure class="app-screenshot">
+          <a class="screenshot-image" href="../assets/velolab/screenshots/markers.png" target="_blank" rel="noopener" aria-label="Apri la schermata: I marker">
+            <img src="../assets/velolab/screenshots/markers.png" alt="VeloLab: i marker" width="600" height="1350" loading="lazy" decoding="async">
+          </a>
+          <figcaption><h3>I marker</h3><p>Segui la guida ai cinque colori e ai punti da rendere visibili.</p></figcaption>
+        </figure>
+      </div>
+      <figure class="app-screenshot screenshot-landscape">
+        <a class="screenshot-image" href="../assets/velolab/screenshots/bike-vector.png" target="_blank" rel="noopener" aria-label="Apri l’anteprima dell’allineamento bici">
+          <img src="../assets/velolab/screenshots/bike-vector.png" alt="Guida di allineamento orizzontale con riferimenti dei perni e geometria del telaio" width="900" height="506" loading="lazy" decoding="async">
+        </a>
+        <figcaption><h3>L’allineamento in orizzontale</h3><p>Anteprima della guida geometrica, qui senza video della fotocamera. Durante la ripresa i riferimenti vengono sovrapposti alla bici.</p></figcaption>
+      </figure>
+    </section>
     <section class="section" id="funzioni">
       <div class="section-heading">
         <h2>Dalla preparazione alla pedalata</h2>
@@ -72,6 +112,23 @@
         </div>
       </div>
       <p class="release-note">Le immagini vengono elaborate sul dispositivo. Luce, marker e prospettiva influenzano le misure: VeloLab è uno strumento di osservazione in sviluppo, con accuratezza da validare.</p>
+    </section>
+    <section class="section marker-section" id="marker" aria-labelledby="markers-title">
+      <div class="section-heading">
+        <p class="eyebrow">Prepara la prova</p>
+        <h2 id="markers-title">Stampa i tuoi marker</h2>
+        <p>Lo stesso PDF disponibile nell’app: due pagine A4 con cinque colori, dischetti da 30 e 40 mm e una scala di controllo da 5 cm.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="button primary" href="../assets/velolab/velolab-marker.pdf" download="velolab-marker.pdf">Scarica il PDF dei marker</a>
+      </div>
+      <ol class="install-steps marker-steps">
+        <li><strong>Stampa a colori al 100%</strong>, senza adattare alla pagina, su carta opaca. Controlla con un righello che la barra da 5 cm abbia la misura indicata, poi ritaglia i dischetti.</li>
+        <li><strong>Sulla persona usa biadesivo specifico per la pelle</strong>, sul retro del dischetto e su pelle pulita e asciutta. Evita il biadesivo da bricolage sulla pelle. Segui i riferimenti anatomici della guida nell’app.</li>
+        <li><strong>Sulla scarpa puoi usare normale biadesivo.</strong> Sui vestiti scegli tessuti aderenti e fermi: se il tessuto scivola, si sposta anche il riferimento.</li>
+        <li><strong>Lascia scoperta la faccia colorata.</strong> Evita nastro lucido e plastificazione sopra il colore. Fai qualche pedalata lenta e controlla che i marker restino fermi e ben visibili.</li>
+      </ol>
+      <p class="release-note">Il fissaggio con biadesivo per la pelle è utilizzato anche nei sistemi di motion capture: <a href="https://docs.qualisys.com/getting-started/content/10_how_to_prepare_your_subject/placing_motion_capture_markers.htm">guida Qualisys al posizionamento dei marker</a>.</p>
     </section>
     <section class="section install-section" id="installazione">
       <div class="section-heading"><h2>Installa VeloLab</h2></div>

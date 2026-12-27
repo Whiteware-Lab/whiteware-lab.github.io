@@ -55,3 +55,5 @@ This is intentionally plain HTML/CSS. No build system, no npm, no framework.
 ## VeloLab
 
 La scheda in home apre `/velolab/`, con logo ufficiale, funzioni e installazione Android. Il pulsante risolve l’APK dell’ultima release pubblica di `Whiteware-Lab/VeloLab-releases` tramite API GitHub. Senza JavaScript o in caso di errore/rate limit rimane il collegamento alla release latest. Nessuna versione è fissata nel sito e il codice privato dell’app non è collegato.
+
+La pagina VeloLab include una galleria di schermate dimostrative dell’app e il PDF marker offline, copiato dall’asset ufficiale dell’app. Le immagini si aprono a piena risoluzione e la galleria si adatta a telefono, tablet e desktop.
