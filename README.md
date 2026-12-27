@@ -51,3 +51,7 @@ Folder: /root
 ## Notes
 
 This is intentionally plain HTML/CSS. No build system, no npm, no framework.
+
+## VeloLab
+
+La scheda in home apre `/velolab/`, con logo ufficiale, funzioni e installazione Android. Il pulsante risolve l’APK dell’ultima release pubblica di `Whiteware-Lab/VeloLab-releases` tramite API GitHub. Senza JavaScript o in caso di errore/rate limit rimane il collegamento alla release latest. Nessuna versione è fissata nel sito e il codice privato dell’app non è collegato.
