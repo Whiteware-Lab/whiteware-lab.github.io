@@ -1,0 +1,52 @@
+.livella-preview {
+  margin: 0;
+  padding: clamp(24px, 5vw, 46px);
+  color: #f0f8f8;
+  background: #0d141c;
+  border-color: #263745;
+  text-align: center;
+}
+
+.livella-preview p {
+  margin: 0;
+  color: #99afbc;
+  font-size: 0.9rem;
+}
+
+.livella-preview strong {
+  display: block;
+  line-height: 1.15;
+  margin: 4px 0 22px;
+  font-size: clamp(2.6rem, 7vw, 4rem);
+  font-weight: 400;
+}
+
+.livella-dial {
+  position: relative;
+  width: min(100%, 256px);
+  aspect-ratio: 1;
+  margin: 0 auto;
+  border: 8px solid #182a37;
+  border-radius: 50%;
+  box-shadow: 0 0 0 1px #466271, 0 8px 26px #05080c;
+  background:
+    linear-gradient(90deg, transparent calc(50% - .5px), #476b70 50%, transparent calc(50% + .5px)),
+    linear-gradient(transparent calc(50% - .5px), #476b70 50%, transparent calc(50% + .5px)),
+    radial-gradient(circle, transparent 17%, #6b9b9e 17.5% 18%, transparent 18.5% 36%,
+      #497079 36.5% 37%, transparent 37.5% 54%, #497079 54.5% 55%,
+      transparent 55.5% 69%, #497079 69.5% 70%, transparent 70.5%),
+    radial-gradient(circle at 50% 35%, #25444c, #172c38 58%, #101c27);
+}
+
+.livella-dial span {
+  position: absolute;
+  top: 34%;
+  left: 64%;
+  width: 15%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border: 1px solid #d0fff2;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 27%, #e2fff7, #9adfd2 45%, #579a94);
+  box-shadow: 0 2px 0 4px #071a22a0, 0 0 16px #89f0d653;
+}
